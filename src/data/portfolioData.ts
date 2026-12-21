@@ -1,16 +1,26 @@
 import { ProjectItem, SkillItem, JourneyMilestone, AboutTrait } from '../types/portfolio';
 
+import heroDeskImg from '../assets/images/hero_developer_desk_1790647935314.jpg';
+import aboutSceneryImg from '../assets/images/about_developer_scenery_1790647950595.jpg';
+import aiVideoGenImg from '../assets/images/ai_video_generator_1790647962385.jpg';
+import game2DImg from '../assets/images/game_project_thumb_1790647974208.jpg';
+import smartHomeImg from '../assets/images/smarthome_project_thumb_1790647984805.jpg';
+import studyAssistantImg from '../assets/images/study_assistant_thumb_1790647999469.jpg';
+import cubeSolverImg from '../assets/images/cube_solver_thumb_1790648013590.jpg';
+import mobileAppImg from '../assets/images/mobile_app_thumb_1790648025498.jpg';
+import techQuizImg from '../assets/images/tech_quiz_thumb_1790648038210.jpg';
+
 // Local high fidelity assets generated for the portfolio
 export const ASSETS = {
-  heroDesk: '/src/assets/images/hero_developer_desk_1790647935314.jpg',
-  aboutScenery: '/src/assets/images/about_developer_scenery_1790647950595.jpg',
-  aiVideoGen: '/src/assets/images/ai_video_generator_1790647962385.jpg',
-  game2D: '/src/assets/images/game_project_thumb_1790647974208.jpg',
-  smartHome: '/src/assets/images/smarthome_project_thumb_1790647984805.jpg',
-  studyAssistant: '/src/assets/images/study_assistant_thumb_1790647999469.jpg',
-  cubeSolver: '/src/assets/images/cube_solver_thumb_1790648013590.jpg',
-  mobileApp: '/src/assets/images/mobile_app_thumb_1790648025498.jpg',
-  techQuiz: '/src/assets/images/tech_quiz_thumb_1790648038210.jpg',
+  heroDesk: heroDeskImg,
+  aboutScenery: aboutSceneryImg,
+  aiVideoGen: aiVideoGenImg,
+  game2D: game2DImg,
+  smartHome: smartHomeImg,
+  studyAssistant: studyAssistantImg,
+  cubeSolver: cubeSolverImg,
+  mobileApp: mobileAppImg,
+  techQuiz: techQuizImg,
 };
 
 export const PERSONAL_INFO = {
